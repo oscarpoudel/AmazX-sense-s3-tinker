@@ -1,0 +1,2 @@
+# Optional: only needed for --show (live preview) and --record (mp4)
+opencv-python
