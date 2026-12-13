@@ -1,6 +1,7 @@
 # python_receiver
 
-Python tools for the camera on the Seeed XIAO ESP32S3 Sense board.
+Python tools for the camera on the Seeed XIAO ESP32S3 Sense board. The
+firmware they talk to is in [`../CameraWebServer_for_esp-arduino_3.0.x`](../CameraWebServer_for_esp-arduino_3.0.x).
 
 The board runs the CameraWebServer firmware and exposes:
 

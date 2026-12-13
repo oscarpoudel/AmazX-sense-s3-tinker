@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# outputs from stream_receiver.py / viewer.py
+snapshots/
+frames/
+test_frames/
+*.mp4
+snapshot*.jpg
+
+# editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
